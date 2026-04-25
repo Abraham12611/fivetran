@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  --bg-app: #F7F6F3;
+  --bg-sidebar: #EFEDE8;
+  --bg-content: #FFFFFF;
+  --bg-hover: #E8E6E1;
+  --bg-selected: #E3E0D9;
+
+  --text-primary: #1A1A1A;
+  --text-secondary: #6B6B6B;
+  --text-tertiary: #9B9B9B;
+  --text-placeholder: #ADADAD;
+  --text-inverted: #FFFFFF;
+
+  --border-subtle: #E8E6E2;
+  --border-default: #D8D5CF;
+  --border-strong: #C4C0B8;
+
+  --accent-primary: #1A1A1A;
+  --accent-primary-hover: #333333;
+  --accent-cta: #2D7F4E;
+  --accent-cta-hover: #236040;
+  --accent-cta-text: #FFFFFF;
+
+  --severity-critical: #DC2626;
+  --severity-high: #EA580C;
+  --severity-medium: #CA8A04;
+  --severity-low: #2563EB;
+
+  --sidebar-width: 200px;
+  --content-max-width: 900px;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'SFMono-Regular', Consolas, monospace;
+
+  --radius-xs: 3px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  --transition-fast: 120ms ease;
+  --transition-default: 180ms ease;
+}
+
+@theme inline {
+  --color-bg-app: var(--bg-app);
+  --color-bg-sidebar: var(--bg-sidebar);
+  --color-bg-content: var(--bg-content);
+  --color-bg-hover: var(--bg-hover);
+  --color-bg-selected: var(--bg-selected);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-tertiary: var(--text-tertiary);
+  --color-text-placeholder: var(--text-placeholder);
+  --color-text-inverted: var(--text-inverted);
+
+  --color-border-subtle: var(--border-subtle);
+  --color-border-default: var(--border-default);
+  --color-border-strong: var(--border-strong);
+
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-primary-hover: var(--accent-primary-hover);
+  --color-accent-cta: var(--accent-cta);
+  --color-accent-cta-hover: var(--accent-cta-hover);
+  --color-accent-cta-text: var(--accent-cta-text);
+
+  --color-severity-critical: var(--severity-critical);
+  --color-severity-high: var(--severity-high);
+  --color-severity-medium: var(--severity-medium);
+  --color-severity-low: var(--severity-low);
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
